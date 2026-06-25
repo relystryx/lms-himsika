@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+.next/
+.turbo/
+
+# Lockfiles
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Generated
+backend/src/generated/
+backend/prisma/migrations/
+
+# Coverage
+coverage/
+
+# Uploads
+uploads/

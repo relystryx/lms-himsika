@@ -1,0 +1,11 @@
+// Barrel export untuk komponen halaman landing publik.
+export { default as ClosingSection } from './ClosingSection';
+export { default as ContactForm } from './ContactForm';
+export { default as CountUp } from './CountUp';
+export { default as FeaturesSection } from './FeaturesSection';
+export { default as Footer } from './Footer';
+export { default as HeroSection } from './HeroSection';
+export { default as Navbar } from './Navbar';
+export { default as ProgramSection } from './ProgramSection';
+export { default as Reveal } from './Reveal';
+export { default as StatsSection } from './StatsSection';
